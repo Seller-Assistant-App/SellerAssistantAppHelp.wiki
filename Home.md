@@ -54,7 +54,7 @@ If your goal is to stock up with a bigger number of products on sale, there is a
 ![Stay informed about Product Restrictions.png](https://drive.google.com/file/d/1Lu0Rr83aBdHJjUYuf3ZqpoX7t24ZMem9/view?usp=sharing)
 
 ### Saving the result in one click for further usage.
-![Export Product Information to Google Sheets in One Click.png](https://drive.google.com/file/d/1zYggS3GosW8G3rR2wUVuLFCIKU4wNj8Y/view?usp=sharing)
+![Export Product Information to Google Sheets in One Click.png](https://drive.google.com/file/d/1zYggS3GosW8G3rR2wUVuLFCIKU4wNj8Y/preview)
 
 All these tasks are solved by the Seller Assistant App.
 
